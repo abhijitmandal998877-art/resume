@@ -1,0 +1,6 @@
+{
+  "name": "Biodata & Resume Maker",
+  "description": "A premium, hybrid (Online/Offline) Biodata and Resume builder app featuring Material 3, local SQLite persistence via Room, custom page settings, photo cropping, and a native PDF generation engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
